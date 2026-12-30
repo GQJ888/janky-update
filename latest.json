@@ -1,0 +1,18 @@
+{
+  "stable": {
+    "versionCode": 594,
+    "versionName": "0.1.594",
+    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.594/janky.apk",
+    "notes": "首个正式版\n· 修复代理设置闪退\n· 隐私锁定增强\n· 脚本工具箱一键验播",
+    "forceUpdate": false,
+    "minVersionCode": 580
+  },
+  "beta": {
+    "versionCode": 600,
+    "versionName": "0.1.600-beta",
+    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.600-beta/janky-beta.apk",
+    "notes": "测试版（功能未稳定，仅供内测）",
+    "forceUpdate": false,
+    "minVersionCode": 580
+  }
+}
