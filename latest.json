@@ -1,9 +1,9 @@
 {
   "stable": {
-    "versionCode": 603,
-    "versionName": "0.1.601",
-    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.601/janky.apk",
-    "notes": "0.1.601 正式版\n· 持续优化播放与稳定性\n· 脚本工具箱体验增强",
+    "versionCode": 610,
+    "versionName": "0.1.608",
+    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.608/janky.apk",
+    "notes": "0.1.608 正式版\n· 优化播放体验\n· 提升稳定性\n· 修复已知问题",
     "forceUpdate": false,
     "minVersionCode": 580
   },
