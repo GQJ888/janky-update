@@ -1,9 +1,11 @@
 {
   "stable": {
-    "versionCode": 613,
-    "versionName": "0.1.611",
-    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.611/janky.apk",
-    "notes": "0.1.611 正式版",
+    "versionCode": 614,
+    "versionName": "0.1.612",
+    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.612/janky.apk",
+    "sha256": "702cc344aeb4892db7fbb96512f09ef197aa16e528bd24df98d8f267c2c6e005",
+    "apkBytes": 58924672,
+    "notes": "0.1.612 正式版\n· 更新下载镜像改为可配置（apkProxies）\n· 403/410 播放中自动重解析续播\n· 历史续播身份修复、搜索去重、内存治理",
     "forceUpdate": false,
     "minVersionCode": 580
   },
