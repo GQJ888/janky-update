@@ -1,9 +1,9 @@
 {
   "stable": {
-    "versionCode": 613,
-    "versionName": "0.1.611",
-    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.611/janky.apk",
-    "notes": "0.1.611 正式版\n· 分类页统一，支持筛选与回到顶部\n· 脚本能力增强（JS 对齐 FongMi；Python 补齐 WebSocket/流式代理/弹窗桥）\n· 代理流式优化，降低内存占用\n· 内存治理与崩溃诊断增强\n· 历史续播身份修复\n· 403/410 自动重解析，重复源去重\n· 直播息屏常亮、占位封面自动补豆瓣",
+    "versionCode": 614,
+    "versionName": "0.1.612",
+    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.612/janky.apk",
+    "notes": "0.1.612 正式版\n· 更新下载镜像改为可配置（apkProxies），以后加镜像不用发版\n· 403/410 播放中自动重解析续播，403/404/502 供数失败闭环\n· 历史续播身份修复：真播 3 秒转源置顶、id 变体合并迁移\n· 搜索跨卡/跨子仓库重复源去重\n· 内存治理与崩溃诊断增强\n· 脚本能力增强、代理流式优化、直播息屏常亮",
     "forceUpdate": false,
     "minVersionCode": 580
   },
