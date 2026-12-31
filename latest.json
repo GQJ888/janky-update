@@ -13,9 +13,9 @@
     "versionCode": 615,
     "versionName": "0.1.612-test",
     "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.612-test/janky.apk",
-    "sha256": "e44660bedef8ecea98b62bc1e640b0d662c2dbe4df31f5341ac9777ee99bf45a",
-    "apkBytes": 66160607,
-    "notes": "0.1.612-test 测试版\n· 播放器增强：MpvZeroCopyPolicy、ManifestReuseCache\n· LiveStreamProbe / MediaContentProbe 改进\n· 仅供内测，功能未稳定",
+    "sha256": "3789e9c3a91f6e543896c86f6e4f5862be4293d95e67fbc5564387c5a0a03dde",
+    "apkBytes": 66993648,
+    "notes": "0.1.612-test 修复闪退版\n· 修复上版闪退问题\n· 播放器增强：MpvZeroCopyPolicy、ManifestReuseCache\n· 仅供内测",
     "forceUpdate": false,
     "minVersionCode": 580
   }
