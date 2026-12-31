@@ -10,10 +10,12 @@
     "minVersionCode": 580
   },
   "beta": {
-    "versionCode": 600,
-    "versionName": "0.1.600-beta",
-    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.600-beta/janky-beta.apk",
-    "notes": "测试版（功能未稳定，仅供内测）",
+    "versionCode": 615,
+    "versionName": "0.1.612-test",
+    "apkUrl": "https://github.com/GQJ888/janky-update/releases/download/v0.1.612-test/janky.apk",
+    "sha256": "e44660bedef8ecea98b62bc1e640b0d662c2dbe4df31f5341ac9777ee99bf45a",
+    "apkBytes": 66160607,
+    "notes": "0.1.612-test 测试版\n· 播放器增强：MpvZeroCopyPolicy、ManifestReuseCache\n· LiveStreamProbe / MediaContentProbe 改进\n· 仅供内测，功能未稳定",
     "forceUpdate": false,
     "minVersionCode": 580
   }
